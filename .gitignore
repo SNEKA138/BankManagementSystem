@@ -1,0 +1,14 @@
+# Compiled files
+*.class
+bin/
+
+# MySQL connector JAR (optional)
+lib/*.jar
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
